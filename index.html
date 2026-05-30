@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clumsy Tinker - Indie apps &amp; games</title>
+  <meta name="description" content="Clumsy Tinker builds thoughtful indie apps and games. Prayer tracking, tools, and more - no ads, privacy-first.">
+  <meta name="theme-color" content="#000b21">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <meta property="og:title" content="Clumsy Tinker">
+  <meta property="og:description" content="Indie apps and games by Clumsy Tinker.">
+  <meta property="og:image" content="assets/header.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://clumsytinker.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-pixels" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <img
+      class="site-header__banner"
+      src="assets/header.png"
+      width="960"
+      height="540"
+      alt="Clumsy Tinker - clumsytinker.com"
+      fetchpriority="high"
+    >
+  </header>
+
+  <main class="site-main">
+    <p class="intro">
+      Indie apps and games - small tools built with care, privacy-first, and no noise.
+    </p>
+
+    <section class="catalog" aria-labelledby="apps-heading">
+      <h2 id="apps-heading" class="section-title">
+        <span class="section-title__accent section-title__accent--orange">Apps</span>
+      </h2>
+
+      <ul class="catalog-list">
+        <li class="card">
+          <div class="card__meta">
+            <span class="card__tag">Android</span>
+            <span class="card__tag card__tag--muted">Tools</span>
+          </div>
+          <h3 class="card__title">Namaz Salah &amp; Fasting Tracker</h3>
+          <p class="card__desc">
+            A calm companion for prayer, fasting, and reflection. Local-first, no ads,
+            optional encrypted Google Drive backup.
+          </p>
+          <a
+            class="card__link"
+            href="https://play.google.com/store/apps/details?id=diloopstudios.com.salahtracker"
+            rel="noopener noreferrer"
+            target="_blank"
+          >Get on Google Play</a>
+        </li>
+
+        <li class="card">
+          <div class="card__meta">
+            <span class="card__tag">Android</span>
+            <span class="card__tag card__tag--muted">Utility</span>
+          </div>
+          <h3 class="card__title">LEET IT!</h3>
+          <p class="card__desc">
+            Encode plain text to leetspeak - or decode it back. Simple, fast, and a little nostalgic.
+          </p>
+          <a
+            class="card__link card__link--cyan"
+            href="https://play.google.com/store/apps/details?id=diloopstudios.com.leetit"
+            rel="noopener noreferrer"
+            target="_blank"
+          >Get on Google Play</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="catalog catalog--games" aria-labelledby="games-heading">
+      <h2 id="games-heading" class="section-title">
+        <span class="section-title__accent section-title__accent--cyan">Games</span>
+      </h2>
+      <p class="catalog-empty">
+        New projects brewing - follow along for releases.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <hr class="pixel-divider" aria-hidden="true">
+    <nav class="site-footer__links" aria-label="Social and store links">
+      <a href="https://clumsytinker.com/">clumsytinker.com</a>
+      <a href="https://x.com/_clumsytinker" rel="noopener noreferrer" target="_blank">@_clumsytinker</a>
+      <a href="https://www.youtube.com/@clumsytinker" rel="noopener noreferrer" target="_blank">YouTube</a>
+      <a
+        href="https://play.google.com/store/apps/developer?id=Clumsy+Tinker"
+        rel="noopener noreferrer"
+        target="_blank"
+      >Google Play</a>
+    </nav>
+    <p class="site-footer__copy">&copy; <span id="year"></span> Clumsy Tinker</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
