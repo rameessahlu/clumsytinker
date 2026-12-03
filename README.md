@@ -1,19 +1,19 @@
-# Clumsy Tinker - static homepage
+# Clumsy Tinker
 
-A minimal single-page site for [clumsytinker.com](https://clumsytinker.com/).
+The studio catalogue for [clumsytinker.com](https://clumsytinker.com/).
 
-## Deploy
+## Website
 
-Upload the project root to any static host (GitHub Pages, Cloudflare Pages, Netlify, S3, etc.). No build step required.
+Open `index.html` in a browser to preview. Edit the game and app cards in the `#games` and `#apps` sections.
+
+To deploy, upload these files and this directory to your static host. The site needs no build step.
 
 ```
 index.html
 styles.css
 assets/
-  logo.png
-  header.png
 ```
 
-## Edit catalog
+## Studio assets
 
-Add or update app cards in `index.html` inside `.catalog-list`. Games section uses `.catalog--games` when you have releases to list.
+Keep the `brand-kit/` folder with your internal project files. It is ignored by Git in this website checkout. When uploading manually, use the public file list above. The [kit guide](brand-kit/README.md) covers reusable Godot intros, Android splash resources, and web headers in a local checkout containing the kit.

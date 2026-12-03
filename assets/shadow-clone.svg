@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="374" viewBox="0 0 690 374" fill="none">
+  <defs>
+    <pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse">
+      <path d="M31 0H0v31" stroke="#c8a5f7" stroke-opacity=".13"/>
+    </pattern>
+    <radialGradient id="arena" cx="50%" cy="57%" r="78%">
+      <stop stop-color="#4c306c"/><stop offset="1" stop-color="#20152f"/>
+    </radialGradient>
+    <linearGradient id="trace" x1="124" y1="206" x2="553" y2="164" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ab81f0" stop-opacity="0"/><stop offset=".6" stop-color="#ceaeff"/><stop offset="1" stop-color="#e5ef8e"/>
+    </linearGradient>
+    <g id="runner">
+      <path d="M-23 24l-26 24m57-16 21 20h24m-64-23 8-19-16-12-22 9m24 24c9 5 17 2 23-7l9-16 16 8 15-7" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-26-9c-4-16 4-33 21-41l16 4c15 6 20 20 17 35C23 0 8 5-5 3c-10-2-17-6-21-12Z" fill="#251933" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+      <path d="m4-23 5 1m7 1 4 1" stroke="currentColor" stroke-width="3.7" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <path fill="url(#arena)" d="M0 0h690v374H0z"/>
+  <path fill="url(#grid)" d="M0 0h690v374H0z"/>
+  <path d="m342 35 267 150-263 154L79 189 342 35Z" stroke="#b396e2" stroke-opacity=".29" stroke-width="1.5"/>
+  <path d="m342 73 201 112-196 116-203-113L342 73Z" stroke="#b396e2" stroke-opacity=".22" stroke-width="1.5"/>
+  <path d="M97 245c89-64 165-88 232-59 68 30 78 71 135 54 29-9 48-31 73-67" stroke="#986bdb" stroke-opacity=".25" stroke-width="12" stroke-linecap="round"/>
+  <path d="M97 245c89-64 165-88 232-59 68 30 78 71 135 54 29-9 48-31 73-67" stroke="url(#trace)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="2 10"/>
+  <path d="m175 132-39 10m26 11-37 10m206-38-43 8m52 11-82 20m226-44-57 14m50 8-36 9" stroke="#bc91fe" stroke-opacity=".52" stroke-width="2.5" stroke-linecap="round"/>
+  <g color="#9770ce" opacity=".65"><use href="#runner" transform="translate(203 199) rotate(-12) scale(.83)"/></g>
+  <g color="#c7a3fd" opacity=".82"><use href="#runner" transform="translate(331 196) rotate(8) scale(1.05)"/></g>
+  <g color="#e5ef8e"><use href="#runner" transform="translate(492 179) rotate(-15) scale(1.42)"/></g>
+  <path d="M581 91v22m-11-11h22m-481 85v13m-6-6h12m459 80v15m-7-7h14" stroke="#e5ef8e" stroke-width="2" stroke-linecap="round"/>
+  <path d="m101 98 9-5 9 5-9 5-9-5Zm292 180 10-6 10 6-10 6-10-6Zm-26-169 11-6 11 6-11 6-11-6Z" fill="#ceaeff" fill-opacity=".65"/>
+</svg>
