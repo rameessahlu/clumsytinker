@@ -305,25 +305,26 @@ h2 {
   color: var(--muted);
 }
 
-.app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.app-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18.75rem), 1fr)); gap: 1.25rem; }
 
 .app-card {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: clamp(1.15rem, 3vw, 2.3rem);
+  padding: clamp(1.15rem, 2.5vw, 2rem);
 }
 
 .app-card--namaz { background: #f2f2d8; }
-.app-card--leet { background: #f9e5dc; }
+.app-card--voidtype { background: #eee8f6; }
+.app-card--gallery { background: #e2ede8; }
 
 .app-top {
   display: flex;
-  align-items: center;
-  gap: clamp(.75rem, 2.3vw, 1.35rem);
+  align-items: flex-start;
+  gap: clamp(.75rem, 1.8vw, 1.1rem);
 }
 
-.app-top img { flex: none; width: clamp(3.6rem, 8vw, 5.5rem); height: auto; }
+.app-top img { flex: none; width: clamp(3.6rem, 6.5vw, 4.5rem); height: auto; border-radius: .8rem; }
 
 .app-top h3 {
   margin-top: .4rem;

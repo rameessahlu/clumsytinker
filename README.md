@@ -16,4 +16,4 @@ assets/
 
 ## Studio assets
 
-Keep the `brand-kit/` folder with your internal project files. It is ignored by Git in this website checkout. When uploading manually, use the public file list above. The [kit guide](brand-kit/README.md) covers reusable Godot intros, Android splash resources, and web headers in a local checkout containing the kit.
+The internal studio assets live in the separate `clumsytinker-brand-kit` repository. In the local workspace, it sits alongside this checkout at `../clumsytinker-brand-kit/`. Its README covers the Godot intros, Android splash resources, web headers, and YouTube assets. When uploading the website manually, use the public file list above.
