@@ -271,22 +271,28 @@ h2 {
 }
 
 .game-card {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  display: flex;
+  flex-direction: column;
 }
 
 .game-art {
   width: 100%;
-  height: 100%;
-  min-height: 20rem;
+  height: auto;
+  aspect-ratio: 1.85;
   object-fit: cover;
-  border-right: var(--keyline);
+  border-bottom: var(--keyline);
   background-color: #2b1c3e;
 }
 
+.game-card--shadow { background: #eee8f6; }
+.game-card--ion { background: #e2ede8; }
+
 .game-copy {
-  align-self: center;
-  padding: clamp(1.4rem, 3.8vw, 3.3rem);
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.15rem, 2.5vw, 2rem);
 }
 
 .category { color: #59427d; }
@@ -300,10 +306,11 @@ h2 {
 }
 
 .game-copy > p:not(.category), .app-card > p {
-  max-width: 29rem;
   margin: .8rem 0 1.25rem;
   color: var(--muted);
 }
+
+.game-copy .button { margin-top: auto; }
 
 .app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 
@@ -363,8 +370,7 @@ h2 {
   .hero-summary { margin-block: 1rem 1.2rem; }
   .hero-actions .button { padding-inline: .82rem; font-size: .94rem; }
   .workshop { max-width: 32rem; }
-  .game-card, .app-grid { grid-template-columns: minmax(0, 1fr); }
-  .game-art { min-height: 0; height: auto; aspect-ratio: 1.85; border-right: 0; border-bottom: var(--keyline); }
+  .app-grid { grid-template-columns: minmax(0, 1fr); }
   .app-top img { width: 4.5rem; }
   .section-heading { padding-block: 1rem; }
 }
