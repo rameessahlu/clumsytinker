@@ -270,47 +270,18 @@ h2 {
   background: var(--white);
 }
 
-.game-card {
-  display: flex;
-  flex-direction: column;
-}
-
-.game-art {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1.85;
-  object-fit: cover;
-  border-bottom: var(--keyline);
-  background-color: #2b1c3e;
-}
-
-.game-card--shadow { background: #eee8f6; }
-.game-card--ion { background: #e2ede8; }
-
-.game-copy {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: clamp(1.15rem, 2.5vw, 2rem);
-}
+.app-card--shadow { background: #eee8f6; }
+.app-card--ion { background: #e2ede8; }
+.app-card--kebda { background: #f3e3d7; }
+.app-card--chai { background: #eee8d6; }
 
 .category { color: #59427d; }
 .category span { padding-inline: .15em; }
 
-.game-copy h3 {
-  margin-top: .65rem;
-  font-size: clamp(2.05rem, 4.1vw, 3.6rem);
-  line-height: 1;
-  letter-spacing: -.055em;
-}
-
-.game-copy > p:not(.category), .app-card > p {
+.app-card > p {
   margin: .8rem 0 1.25rem;
   color: var(--muted);
 }
-
-.game-copy .button { margin-top: auto; }
 
 .app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 
@@ -318,13 +289,15 @@ h2 {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: clamp(1.15rem, 2.5vw, 2rem);
+  min-height: 18rem;
+  padding: clamp(.95rem, 2vw, 1.35rem);
 }
 
 .app-card--namaz { background: #f2f2d8; }
 .app-card--voidtype { background: #eee8f6; }
 .app-card--gallery { background: #e2ede8; }
 .app-card--pets { background: #f6e8dc; }
+.game-card .app-top img { height: 4rem; object-fit: cover; }
 
 .app-top {
   display: flex;
