@@ -270,12 +270,16 @@ h2 {
   --gap: 1rem;
   --count: 5;
   --about: 15rem;
-  --w: calc((100cqi - (var(--count) - 1) * var(--gap) - var(--about)) / var(--count));
+  --open: 1;
+  --w: calc((100cqi - (var(--count) - 1) * var(--gap) - var(--open) * var(--about)) / var(--count));
   display: flex;
   gap: var(--gap);
 }
 
 .launcher:not(:has(.tile:nth-child(5))) { --count: 4; }
+
+/* Two featured tiles share the row, so each gets a narrower description. */
+.launcher--duo { --open: 2; --about: 10.5rem; }
 
 .tile {
   --tile: var(--white);
@@ -302,6 +306,7 @@ h2 {
 .tile--chai { --tile: #eee8d6; }
 .tile--shadow, .tile--voidtype { --tile: #eee8f6; }
 .tile--ion, .tile--gallery { --tile: #e2ede8; }
+.tile--fetch { --tile: #f3e6d0; }
 .tile--puddle { --tile: #dfebee; }
 .tile--namaz { --tile: #f2f2d8; }
 .tile--pets { --tile: #f6e8dc; }
@@ -357,6 +362,8 @@ h2 {
   transition: opacity .12s ease;
 }
 
+.launcher--duo .tile-about { font-size: .8rem; }
+.launcher--duo .tile-meta { gap: .15rem; font-size: .75rem; }
 .tile.is-open .tile-about { opacity: 1; transition: opacity .2s ease .1s; }
 
 .tile-badge {
@@ -414,9 +421,9 @@ h2 {
 
 .copyright { margin: 0; color: var(--muted); font-size: .875rem; }
 
-/* Too narrow for one row: the featured tile stays open across two columns,
+/* Too narrow for one row: featured tiles stay open across two columns,
    and the other tiles show their description in place. */
-@media (max-width: 74rem) {
+@media (max-width: 79rem) {
   .launcher, .launcher:not(:has(.tile:nth-child(5))) {
     --count: 3;
     --w: calc((100cqi - (var(--count) - 1) * var(--gap)) / var(--count));
@@ -424,6 +431,7 @@ h2 {
     display: grid;
     grid-template-columns: repeat(var(--count), minmax(0, 1fr));
   }
+  .launcher--duo { --count: 4; }
   .tile, .tile.is-open { width: auto; }
   .tile--featured { grid-column: span 2; }
   .tile--featured .tile-about { opacity: 1; }
@@ -440,7 +448,7 @@ h2 {
   }
 }
 
-@media (max-width: 74rem) and (hover: none) {
+@media (max-width: 79rem) and (hover: none) {
   .tile:not(.tile--featured) .tile-about { padding-top: 2.1rem; }
 }
 
@@ -470,7 +478,7 @@ h2 {
   .hero h1 { font-size: clamp(2.3rem, 11vw, 2.6rem); }
   .launcher, .launcher:not(:has(.tile:nth-child(5))) { --gap: .6rem; }
   .tile { min-height: 17rem; }
-  .tile-meta { gap: .1rem; font-size: .7rem; }
+  .tile .tile-meta { gap: .1rem; font-size: .7rem; }
   .hero-actions .button { padding-inline: .75rem; }
 }
 
