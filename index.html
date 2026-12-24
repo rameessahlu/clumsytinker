@@ -18,6 +18,13 @@
   <meta property="og:url" content="https://clumsytinker.com/">
 </head>
 <body id="top">
+  <svg hidden aria-hidden="true">
+    <symbol id="play-icon" viewBox="0 0 20 20" fill="none">
+      <path d="M4 3.4c0-.8.9-1.3 1.6-.9l11.2 6.6a1 1 0 0 1 0 1.8L5.6 17.5c-.7.4-1.6-.1-1.6-.9V3.4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="m5 3 9 9.4m-9 4.5 9-9.4" stroke="currentColor" stroke-width="1.35"/>
+    </symbol>
+  </svg>
+
   <a class="skip-link" href="#content">Skip to content</a>
 
   <header class="site-header">
@@ -31,10 +38,7 @@
         <a href="#apps">Apps</a>
       </nav>
       <a target="_blank" rel="noopener" class="button button--header" href="https://play.google.com/store/apps/developer?id=Clumsy+Tinker">
-        <svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17" fill="none">
-          <path d="M4 3.4c0-.8.9-1.3 1.6-.9l11.2 6.6a1 1 0 0 1 0 1.8L5.6 17.5c-.7.4-1.6-.1-1.6-.9V3.4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-          <path d="m5 3 9 9.4m-9 4.5 9-9.4" stroke="currentColor" stroke-width="1.35"/>
-        </svg>
+        <svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17"><use href="#play-icon"/></svg>
         Google Play
       </a>
     </div>
@@ -71,50 +75,41 @@
           <path d="M12.5 12v8m-4-4h8m14-2h.1m3.4 4h.1" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
         </svg>
       </div>
-      <div class="app-grid game-grid">
-        <article class="app-card game-card app-card--kebda">
-          <div class="app-top">
-            <img src="assets/kebda-catch.png" width="88" height="88" alt="" loading="lazy">
-            <div>
-              <p class="eyebrow category">Android <span aria-hidden="true">·</span> Arcade</p>
-              <h3>Kebda Catch</h3>
-            </div>
-          </div>
-          <p>Catch the order and build Egyptian liver sandwiches by the sea in Alexandria. A handmade street-food arcade game with quick offline rounds.</p>
-          <a target="_blank" rel="noopener" class="button button--secondary" href="https://play.google.com/store/apps/details?id=com.clumsytinker.kebda_catch" aria-label="Get Kebda Catch on Google Play">Get on Google Play</a>
+      <div class="launcher">
+        <article class="tile tile--kebda tile--featured is-open">
+          <img class="tile-icon" src="assets/kebda-catch.png" width="72" height="72" alt="" loading="lazy">
+          <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.kebda_catch" aria-describedby="about-kebda">Kebda Catch<span class="visually-hidden"> on Google Play</span></a></h3>
+          <p class="tile-about" id="about-kebda"><span class="tile-badge">Featured</span> <span>Catch the order and build Egyptian liver sandwiches by the sea in Alexandria. A handmade street-food arcade game with quick offline rounds.</span></p>
+          <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Arcade</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+          <button class="tile-info" type="button" aria-expanded="true" aria-controls="about-kebda" aria-label="About Kebda Catch">i</button>
         </article>
-        <article class="app-card game-card app-card--chai">
-          <div class="app-top">
-            <img src="assets/chai-catch.png" width="88" height="88" alt="" loading="lazy">
-            <div>
-              <p class="eyebrow category">Android <span aria-hidden="true">·</span> Arcade</p>
-              <h3>Chai Catch: Chaya Kada</h3>
-            </div>
-          </div>
-          <p>Pour chai, stretch the stream, and serve a lively clay Kerala tea shop. Quick one-finger rounds, customer combos, and offline play.</p>
-          <a target="_blank" rel="noopener" class="button button--secondary" href="https://play.google.com/store/apps/details?id=com.clumsytinker.chayacatch" aria-label="Get Chai Catch: Chaya Kada on Google Play">Get on Google Play</a>
+        <article class="tile tile--chai">
+          <img class="tile-icon" src="assets/chai-catch.png" width="72" height="72" alt="" loading="lazy">
+          <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.chayacatch" aria-describedby="about-chai">Chai Catch: Chaya Kada<span class="visually-hidden"> on Google Play</span></a></h3>
+          <p class="tile-about" id="about-chai"><span>Pour chai, stretch the stream, and serve a lively clay Kerala tea shop. Quick one-finger rounds, customer combos, and offline play.</span></p>
+          <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Arcade</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+          <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-chai" aria-label="About Chai Catch: Chaya Kada">i</button>
         </article>
-        <article class="app-card game-card app-card--shadow">
-          <div class="app-top">
-            <img src="assets/shadow-clone.svg" width="88" height="88" alt="" loading="lazy">
-            <div>
-              <p class="eyebrow category">Android <span aria-hidden="true">·</span> Arcade</p>
-              <h3>Shadow Clone</h3>
-            </div>
-          </div>
-          <p>Steer a star through a painted night sky as echoes trace your past routes. Chain clone clashes, trigger bullet time, and unleash an overdrive supernova.</p>
-          <a target="_blank" rel="noopener" class="button button--secondary" href="https://play.google.com/store/apps/details?id=diloopstudios.com.game.shadowclone" aria-label="Get Shadow Clone on Google Play">Get on Google Play</a>
+        <article class="tile tile--shadow">
+          <img class="tile-icon" src="assets/shadow-clone.png" width="72" height="72" alt="" loading="lazy">
+          <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=diloopstudios.com.game.shadowclone" aria-describedby="about-shadow">Shadow Clone<span class="visually-hidden"> on Google Play</span></a></h3>
+          <p class="tile-about" id="about-shadow"><span>Steer a star through a painted night sky as echoes trace your past routes. Chain clone clashes, trigger bullet time, and unleash an overdrive supernova.</span></p>
+          <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Arcade</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+          <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-shadow" aria-label="About Shadow Clone">i</button>
         </article>
-        <article class="app-card game-card app-card--ion">
-          <div class="app-top">
-            <img src="assets/ion-trail-icon.png" width="88" height="88" alt="" loading="lazy">
-            <div>
-              <p class="eyebrow category">Android <span aria-hidden="true">·</span> Arcade</p>
-              <h3>Ion Trail: Arcade Space Snake</h3>
-            </div>
-          </div>
-          <p>Race across glowing space courts, trace every path, and grow your ship’s cargo train through 43 stages. Play with touch, gamepad, or keyboard.</p>
-          <a target="_blank" rel="noopener" class="button button--secondary" href="https://play.google.com/store/apps/details?id=com.clumsytinker.iontrail" aria-label="Get Ion Trail on Google Play">Get on Google Play</a>
+        <article class="tile tile--ion">
+          <img class="tile-icon" src="assets/ion-trail-icon.png" width="72" height="72" alt="" loading="lazy">
+          <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.iontrail" aria-describedby="about-ion">Ion Trail: Arcade Space Snake<span class="visually-hidden"> on Google Play</span></a></h3>
+          <p class="tile-about" id="about-ion"><span>Race across glowing space courts, trace every path, and grow your ship’s cargo train through 43 stages. Play with touch, gamepad, or keyboard.</span></p>
+          <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Arcade</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+          <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-ion" aria-label="About Ion Trail: Arcade Space Snake">i</button>
+        </article>
+        <article class="tile tile--puddle">
+          <img class="tile-icon" src="assets/puddle-paws.png" width="72" height="72" alt="" loading="lazy">
+          <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.diloopstudios.DisinfectantTunnelForPets" aria-describedby="about-puddle">Puddle Paws<span class="visually-hidden"> on Google Play</span></a></h3>
+          <p class="tile-about" id="about-puddle"><span>Tap to make it rain and wash the muddy pets parading through a colorful cartoon town. Quick, splashy rounds for animal lovers.</span></p>
+          <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Casual</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+          <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-puddle" aria-label="About Puddle Paws">i</button>
         </article>
       </div>
     </section>
@@ -127,50 +122,34 @@
           <path d="m11 8 9 1.4m-9.5 17.6 5 .8M31.5 8v9M27 12.5h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
       </div>
-      <div class="app-grid">
-        <article class="app-card app-card--namaz">
-          <div class="app-top">
-            <img src="assets/namaz.svg" width="88" height="88" alt="" loading="lazy">
-            <div>
-              <p class="eyebrow category">Android <span aria-hidden="true">·</span> Tools</p>
-              <h3>Namaz Salah &amp; Fasting Tracker</h3>
-            </div>
-          </div>
-          <p>A calm companion for prayer, fasting, and reflection. Local-first, with optional encrypted Google Drive backup.</p>
-          <a target="_blank" rel="noopener" class="button button--secondary" href="https://play.google.com/store/apps/details?id=diloopstudios.com.salahtracker" aria-label="Get Namaz Salah &amp; Fasting Tracker on Google Play">Get on Google Play</a>
+      <div class="launcher">
+        <article class="tile tile--gallery tile--featured is-open">
+          <img class="tile-icon" src="assets/clumsy-gallery.png" width="72" height="72" alt="" loading="lazy">
+          <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.gallery" aria-describedby="about-gallery">Clumsy Gallery<span class="visually-hidden"> on Google Play</span></a></h3>
+          <p class="tile-about" id="about-gallery"><span class="tile-badge">Featured</span> <span>Compare photos and videos side by side, sync zoom and pan, or reveal edits with a before-and-after slider. Find similar shots and keep your library on your device.</span></p>
+          <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Photos</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+          <button class="tile-info" type="button" aria-expanded="true" aria-controls="about-gallery" aria-label="About Clumsy Gallery">i</button>
         </article>
-        <article class="app-card app-card--voidtype">
-          <div class="app-top">
-            <img src="assets/voidtype.png" width="88" height="88" alt="" loading="lazy">
-            <div>
-              <p class="eyebrow category">Android <span aria-hidden="true">·</span> Text tools</p>
-              <h3>VoidType</h3>
-            </div>
-          </div>
-          <p>Style handles, bios, and captions with 1337 text and symbols. Build profile kits, draw custom alphabets, and share your designs as PNGs.</p>
-          <a target="_blank" rel="noopener" class="button button--secondary" href="https://play.google.com/store/apps/details?id=diloopstudios.com.leetit" aria-label="Get VoidType on Google Play">Get on Google Play</a>
+        <article class="tile tile--namaz">
+          <img class="tile-icon" src="assets/namaz.svg" width="72" height="72" alt="" loading="lazy">
+          <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=diloopstudios.com.salahtracker" aria-describedby="about-namaz">Namaz Salah &amp; Fasting Tracker<span class="visually-hidden"> on Google Play</span></a></h3>
+          <p class="tile-about" id="about-namaz"><span>A calm companion for prayer, fasting, and reflection. Local-first, with optional encrypted Google Drive backup.</span></p>
+          <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Tools</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+          <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-namaz" aria-label="About Namaz Salah &amp; Fasting Tracker">i</button>
         </article>
-        <article class="app-card app-card--gallery">
-          <div class="app-top">
-            <img src="assets/clumsy-gallery.png" width="88" height="88" alt="" loading="lazy">
-            <div>
-              <p class="eyebrow category">Android <span aria-hidden="true">·</span> Photos</p>
-              <h3>Clumsy Gallery</h3>
-            </div>
-          </div>
-          <p>Compare photos and videos side by side, sync zoom and pan, or reveal edits with a before-and-after slider. Find similar shots and keep your library on your device.</p>
-          <a target="_blank" rel="noopener" class="button button--secondary" href="https://play.google.com/store/apps/details?id=com.clumsytinker.gallery" aria-label="Get Clumsy Gallery on Google Play">Get on Google Play</a>
+        <article class="tile tile--voidtype">
+          <img class="tile-icon" src="assets/voidtype.png" width="72" height="72" alt="" loading="lazy">
+          <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=diloopstudios.com.leetit" aria-describedby="about-voidtype">VoidType<span class="visually-hidden"> on Google Play</span></a></h3>
+          <p class="tile-about" id="about-voidtype"><span>Style handles, bios, and captions with 1337 text and symbols. Build profile kits, draw custom alphabets, and share your designs as PNGs.</span></p>
+          <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Text tools</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+          <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-voidtype" aria-label="About VoidType">i</button>
         </article>
-        <article class="app-card app-card--pets">
-          <div class="app-top">
-            <img src="assets/pet-medication-tracker.png" width="88" height="88" alt="" loading="lazy">
-            <div>
-              <p class="eyebrow category">Android <span aria-hidden="true">·</span> Pet care</p>
-              <h3>Pet Medication Tracker</h3>
-            </div>
-          </div>
-          <p>Keep every pet's doses, refills, and vet visits on track. Works offline, with reminders and a vet summary PDF to share.</p>
-          <a target="_blank" rel="noopener" class="button button--secondary" href="https://play.google.com/store/apps/details?id=com.clumsytinker.pet_medication_tracker" aria-label="Get Pet Medication Tracker on Google Play">Get on Google Play</a>
+        <article class="tile tile--pets">
+          <img class="tile-icon" src="assets/pet-medication-tracker.png" width="72" height="72" alt="" loading="lazy">
+          <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.pet_medication_tracker" aria-describedby="about-pets">Pet Medication Tracker<span class="visually-hidden"> on Google Play</span></a></h3>
+          <p class="tile-about" id="about-pets"><span>Keep every pet's doses, refills, and vet visits on track. Works offline, with reminders and a vet summary PDF to share.</span></p>
+          <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Pet care</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+          <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-pets" aria-label="About Pet Medication Tracker">i</button>
         </article>
       </div>
     </section>
@@ -193,6 +172,46 @@
   </footer>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    // One tile per section is open at a time. The featured tile is the resting state.
+    for (const launcher of document.querySelectorAll(".launcher")) {
+      const tiles = [...launcher.querySelectorAll(".tile")];
+      const featured = launcher.querySelector(".tile--featured");
+      let timer;
+
+      const open = (tile, delay = 0) => {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          for (const item of tiles) {
+            const isOpen = item === tile;
+            const button = item.querySelector(".tile-info");
+            item.classList.toggle("is-open", isOpen);
+            button.setAttribute("aria-expanded", isOpen);
+            button.textContent = isOpen ? "×" : "i";
+          }
+        }, delay);
+      };
+
+      for (const tile of tiles) {
+        // A short delay stops tiles from opening as the pointer sweeps past.
+        tile.addEventListener("pointerenter", (event) => {
+          if (event.pointerType === "mouse") open(tile, 90);
+        });
+        tile.querySelector("a").addEventListener("focus", (event) => {
+          if (event.target.matches(":focus-visible")) open(tile);
+        });
+        tile.querySelector(".tile-info").addEventListener("click", () => {
+          open(tile.classList.contains("is-open") ? featured : tile);
+        });
+      }
+
+      launcher.addEventListener("pointerleave", (event) => {
+        if (event.pointerType === "mouse") open(featured, 200);
+      });
+      launcher.addEventListener("focusout", (event) => {
+        if (event.relatedTarget && !launcher.contains(event.relatedTarget)) open(featured);
+      });
+    }
   </script>
 </body>
 </html>
