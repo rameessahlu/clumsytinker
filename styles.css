@@ -270,16 +270,28 @@ h2 {
   --gap: 1rem;
   --count: 5;
   --about: 15rem;
-  --open: 1;
-  --w: calc((100cqi - (var(--count) - 1) * var(--gap) - var(--open) * var(--about)) / var(--count));
+  --w: calc((100cqi - (var(--count) - 1) * var(--gap) - var(--about)) / var(--count));
   display: flex;
   gap: var(--gap);
 }
 
-.launcher:not(:has(.tile:nth-child(5))) { --count: 4; }
+/* A row of four with no featured tile: equal widths until one opens. */
+.launcher--even { --count: 4; }
 
-/* Two featured tiles share the row, so each gets a narrower description. */
-.launcher--duo { --open: 2; --about: 10.5rem; }
+/* Two featured tiles that are always open, side by side above a launcher row. */
+.spotlight {
+  --gap: 1rem;
+  --size: calc((100cqi - var(--gap)) / 2);
+  --w: max(9.5rem, var(--size) * .38);
+  --about: calc(var(--size) - var(--w));
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+  margin-bottom: var(--gap);
+}
+
+.spotlight .tile { width: auto; }
+.spotlight .tile-about { opacity: 1; }
 
 .tile {
   --tile: var(--white);
@@ -297,7 +309,7 @@ h2 {
   border-radius: 1.15rem;
   background: var(--tile);
   text-align: center;
-  transition: width .28s cubic-bezier(.3, .7, .2, 1), box-shadow .16s ease;
+  transition: width .28s cubic-bezier(.3, .7, .2, 1), padding-left .28s cubic-bezier(.3, .7, .2, 1), box-shadow .16s ease;
 }
 
 .tile.is-open { width: calc(var(--w) + var(--about)); }
@@ -307,6 +319,7 @@ h2 {
 .tile--shadow, .tile--voidtype { --tile: #eee8f6; }
 .tile--ion, .tile--gallery { --tile: #e2ede8; }
 .tile--fetch { --tile: #f3e6d0; }
+.tile--comic { --tile: #f7e3da; }
 .tile--puddle { --tile: #dfebee; }
 .tile--namaz { --tile: #f2f2d8; }
 .tile--pets { --tile: #f6e8dc; }
@@ -362,8 +375,6 @@ h2 {
   transition: opacity .12s ease;
 }
 
-.launcher--duo .tile-about { font-size: .8rem; }
-.launcher--duo .tile-meta { gap: .15rem; font-size: .75rem; }
 .tile.is-open .tile-about { opacity: 1; transition: opacity .2s ease .1s; }
 
 .tile-badge {
@@ -421,19 +432,26 @@ h2 {
 
 .copyright { margin: 0; color: var(--muted); font-size: .875rem; }
 
+@media (min-width: 74.01rem) {
+  .launcher--even:not(:has(.is-open)) .tile {
+    width: calc(var(--w) + var(--about) / 4);
+    padding-left: calc(.75rem + var(--about) / 8);
+  }
+}
+
 /* Too narrow for one row: featured tiles stay open across two columns,
    and the other tiles show their description in place. */
-@media (max-width: 79rem) {
-  .launcher, .launcher:not(:has(.tile:nth-child(5))) {
+@media (max-width: 74rem) {
+  .launcher {
     --count: 3;
     --w: calc((100cqi - (var(--count) - 1) * var(--gap)) / var(--count));
     --about: calc(var(--w) + var(--gap));
     display: grid;
     grid-template-columns: repeat(var(--count), minmax(0, 1fr));
   }
-  .launcher--duo { --count: 4; }
+  .launcher--even { --count: 4; }
   .tile, .tile.is-open { width: auto; }
-  .tile--featured { grid-column: span 2; }
+  .launcher .tile--featured { grid-column: span 2; }
   .tile--featured .tile-about { opacity: 1; }
   .tile--featured .tile-info { display: none; }
   .tile:not(.tile--featured) .tile-about {
@@ -448,13 +466,15 @@ h2 {
   }
 }
 
-@media (max-width: 79rem) and (hover: none) {
+@media (max-width: 74rem) and (hover: none) {
   .tile:not(.tile--featured) .tile-about { padding-top: 2.1rem; }
 }
 
 @media (max-width: 56rem) {
   .hero { gap: 1.4rem; }
   .hero h1 { font-size: clamp(2.45rem, 6.25vw, 4.3rem); }
+  .spotlight .tile-about { font-size: .8rem; }
+  .launcher--even .tile-meta { gap: .15rem; font-size: .75rem; }
 }
 
 @media (max-width: 44rem) {
@@ -467,7 +487,8 @@ h2 {
   .hero-summary { margin-block: 1rem 1.2rem; }
   .hero-actions .button { padding-inline: .82rem; font-size: .94rem; }
   .workshop { max-width: 32rem; }
-  .launcher, .launcher:not(:has(.tile:nth-child(5))) { --count: 2; --gap: .75rem; }
+  .launcher, .launcher--even { --count: 2; --gap: .75rem; }
+  .spotlight { --gap: .75rem; --size: 100cqi; --w: calc((100cqi - var(--gap)) / 2); grid-template-columns: minmax(0, 1fr); }
   .tile { grid-template-columns: calc(var(--w) - 1.2rem - 4px); min-height: 14.75rem; padding-inline: .6rem; }
   .tile .tile-about, .tile:not(.tile--featured) .tile-about { padding-inline: .6rem; font-size: .8rem; }
   .section-heading { padding-block: 1rem; }
@@ -476,7 +497,7 @@ h2 {
 @media (max-width: 23rem) {
   .shell { width: calc(100% - 2rem); }
   .hero h1 { font-size: clamp(2.3rem, 11vw, 2.6rem); }
-  .launcher, .launcher:not(:has(.tile:nth-child(5))) { --gap: .6rem; }
+  .launcher, .spotlight { --gap: .6rem; }
   .tile { min-height: 17rem; }
   .tile .tile-meta { gap: .1rem; font-size: .7rem; }
   .hero-actions .button { padding-inline: .75rem; }
