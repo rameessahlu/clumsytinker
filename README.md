@@ -10,6 +10,7 @@ To deploy, upload these files and this directory to your static host. The site n
 
 ```
 index.html
+privacy.html
 styles.css
 assets/
 ```
