@@ -503,13 +503,18 @@ h2 {
 
 .catalog.is-filtered .spotlight,
 .catalog.is-filtered .launcher-stack,
-.catalog.is-filtered .launcher { display: contents; }
+.catalog.is-filtered .launcher {
+  display: contents;
+  --gap: inherit;
+  --size: inherit;
+  --w: inherit;
+  --about: inherit;
+}
 
 .catalog.is-filtered .tile,
 .catalog.is-filtered .tile.is-open {
   width: auto;
   grid-column: auto;
-  padding-left: .75rem;
 }
 
 .catalog.is-filtered .tile-about,
@@ -689,7 +694,7 @@ h2 {
 .copyright { margin: 0; color: var(--muted); font-size: .875rem; }
 
 @media (min-width: 74.01rem) {
-  .launcher--even:not(:has(.is-open)) .tile {
+  .catalog:not(.is-filtered) .launcher--even:not(:has(.is-open)) .tile {
     width: calc(var(--w) + var(--about) / var(--count));
     padding-left: calc(.75rem + var(--about) / (var(--count) * 2));
   }
@@ -749,7 +754,10 @@ h2 {
   .spotlight,
   .catalog.is-filtered .apps-grid { --gap: .75rem; --size: 100cqi; --w: calc((100cqi - var(--gap)) / 2); grid-template-columns: minmax(0, 1fr); }
   .tile { grid-template-columns: calc(var(--w) - 1.2rem - 4px); min-height: 14.75rem; padding-inline: .6rem; }
-  .tile .tile-about, .tile:not(.tile--featured) .tile-about { padding-inline: .6rem; font-size: .8rem; }
+  .tile .tile-about,
+  .tile:not(.tile--featured) .tile-about,
+  .catalog.is-filtered .tile-about,
+  .catalog.is-filtered .tile:not(.tile--featured) .tile-about { padding-inline: .6rem; font-size: .8rem; }
   .section-heading { padding-block: 1rem; }
 }
 
