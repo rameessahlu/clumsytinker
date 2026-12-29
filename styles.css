@@ -275,8 +275,7 @@ h2 {
   gap: var(--gap);
 }
 
-/* A row of four with no featured tile: equal widths until one opens. */
-.launcher--even { --count: 4; }
+/* A row with no featured tile: equal widths until one opens. */
 
 /* Two featured tiles that are always open, side by side above a launcher row. */
 .spotlight {
@@ -320,6 +319,7 @@ h2 {
 .tile--ion, .tile--gallery { --tile: #e2ede8; }
 .tile--fetch { --tile: #f3e6d0; }
 .tile--comic { --tile: #f7e3da; }
+.tile--xenon { --tile: #e6ebf0; }
 .tile--puddle { --tile: #dfebee; }
 .tile--namaz { --tile: #f2f2d8; }
 .tile--pets { --tile: #f6e8dc; }
@@ -434,8 +434,8 @@ h2 {
 
 @media (min-width: 74.01rem) {
   .launcher--even:not(:has(.is-open)) .tile {
-    width: calc(var(--w) + var(--about) / 4);
-    padding-left: calc(.75rem + var(--about) / 8);
+    width: calc(var(--w) + var(--about) / var(--count));
+    padding-left: calc(.75rem + var(--about) / (var(--count) * 2));
   }
 }
 
@@ -449,7 +449,6 @@ h2 {
     display: grid;
     grid-template-columns: repeat(var(--count), minmax(0, 1fr));
   }
-  .launcher--even { --count: 4; }
   .tile, .tile.is-open { width: auto; }
   .launcher .tile--featured { grid-column: span 2; }
   .tile--featured .tile-about { opacity: 1; }
@@ -474,7 +473,6 @@ h2 {
   .hero { gap: 1.4rem; }
   .hero h1 { font-size: clamp(2.45rem, 6.25vw, 4.3rem); }
   .spotlight .tile-about { font-size: .8rem; }
-  .launcher--even .tile-meta { gap: .15rem; font-size: .75rem; }
 }
 
 @media (max-width: 44rem) {
@@ -487,7 +485,7 @@ h2 {
   .hero-summary { margin-block: 1rem 1.2rem; }
   .hero-actions .button { padding-inline: .82rem; font-size: .94rem; }
   .workshop { max-width: 32rem; }
-  .launcher, .launcher--even { --count: 2; --gap: .75rem; }
+  .launcher { --count: 2; --gap: .75rem; }
   .spotlight { --gap: .75rem; --size: 100cqi; --w: calc((100cqi - var(--gap)) / 2); grid-template-columns: minmax(0, 1fr); }
   .tile { grid-template-columns: calc(var(--w) - 1.2rem - 4px); min-height: 14.75rem; padding-inline: .6rem; }
   .tile .tile-about, .tile:not(.tile--featured) .tile-about { padding-inline: .6rem; font-size: .8rem; }
