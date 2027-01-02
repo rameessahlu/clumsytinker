@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Clumsy Tinker | Indie games &amp; Android apps</title>
   <meta name="description" content="Clumsy Tinker is an indie studio making small games and thoughtful Android apps. Explore our releases for Android.">
-  <meta name="theme-color" content="#faf7ee">
+  <meta name="theme-color" content="#cfd9c1">
   <link rel="canonical" href="https://clumsytinker.com/">
   <link rel="icon" href="assets/logo.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/logo.png">
@@ -234,12 +234,6 @@
   <main id="content" class="shell">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow hero-kicker">
-          <svg aria-hidden="true" viewBox="0 0 25 25" width="23" height="23">
-            <path d="M10 2h5v6h3v2h5v5h-5v3h-3v5h-5v-5H7v-3H2v-5h5V8h3Z" fill="#bd8857"/>
-          </svg>
-          Independent game &amp; app studio
-        </p>
         <h1 id="hero-title">Small games.<br><span>Odd little apps.</span></h1>
         <p class="hero-summary">We make quick-to-play games and thoughtful Android apps, built with care and free of ads.</p>
         <div class="hero-actions">
@@ -247,11 +241,24 @@
           <a class="button button--secondary" href="#games">Explore our games</a>
         </div>
       </div>
-      <figure class="workshop">
-        <img class="workshop-art" src="assets/workshop.svg" width="560" height="448" alt="">
-        <img class="workshop-mascot" src="assets/tinker.png" width="896" height="832" alt="A smiling, cream-colored pixel-art moth with copper wings holds a wrench" fetchpriority="high">
-        <figcaption><span></span> Tinker, our studio mascot</figcaption>
-      </figure>
+      <img class="hero-mascot" src="assets/tinker.png" width="896" height="832" alt="Tinker, our mascot: a smiling pixel-art moth with copper wings, holding a wrench" fetchpriority="high">
+      <nav class="bench" aria-label="Everything we make">
+        <ul>
+          <li><a href="#tile-fetch"><img src="assets/clumsy-fetch.png" width="64" height="64" alt=""><span>Clumsy Fetch</span></a></li>
+          <li><a href="#tile-gallery"><img src="assets/clumsy-gallery.png" width="64" height="64" alt=""><span>Clumsy Gallery</span></a></li>
+          <li><a href="#tile-keyboard"><img src="assets/ai-grammar-keyboard.png" width="64" height="64" alt=""><span>AI Grammar Keyboard</span></a></li>
+          <li><a href="#tile-xenon"><img src="assets/xenon04.png" width="64" height="64" alt=""><span>Xenon04: CCD &amp; Vintage Camera</span></a></li>
+          <li><a href="#tile-comic"><img src="assets/clumsy-comic-launcher.png" width="64" height="64" alt=""><span>Clumsy Comic Launcher</span></a></li>
+          <li><a href="#tile-namaz"><img src="assets/namaz.svg" width="64" height="64" alt=""><span>Namaz Salah &amp; Fasting Tracker</span></a></li>
+          <li><a href="#tile-voidtype"><img src="assets/voidtype.png" width="64" height="64" alt=""><span>VoidType</span></a></li>
+          <li><a href="#tile-pets"><img src="assets/pet-medication-tracker.png" width="64" height="64" alt=""><span>Pet Medication Tracker</span></a></li>
+          <li><a href="#tile-kebda"><img src="assets/kebda-catch.png" width="64" height="64" alt=""><span>Kebda Catch</span></a></li>
+          <li><a href="#tile-chai"><img src="assets/chai-catch.png" width="64" height="64" alt=""><span>Chai Catch: Chaya Kada</span></a></li>
+          <li><a href="#tile-shadow"><img src="assets/shadow-clone.png" width="64" height="64" alt=""><span>Shadow Clone</span></a></li>
+          <li><a href="#tile-ion"><img src="assets/ion-trail-icon.png" width="64" height="64" alt=""><span>Ion Trail: Arcade Space Snake</span></a></li>
+          <li><a href="#tile-puddle"><img src="assets/puddle-paws.png" width="64" height="64" alt=""><span>Puddle Paws</span></a></li>
+        </ul>
+      </nav>
     </section>
 
     <section class="catalog" id="apps" aria-labelledby="apps-title">
@@ -273,22 +280,24 @@
       </div>
       <div class="apps-grid">
         <div class="spotlight">
-          <article class="tile tile--fetch tile--featured" data-cat="tools" data-privacy="Ad-free · No account needed" data-highlights="Download videos, music, files, and torrents with pause and resume|Built-in browser automatically detects media and blocks ads|No sign-in, no tracking, and no subscription fees">
+          <article id="tile-fetch" class="tile tile--fetch tile--featured showcase" data-cat="tools" data-privacy="Ad-free · No account needed" data-highlights="Download videos, music, files, and torrents with pause and resume|Built-in browser automatically detects media and blocks ads|No sign-in, no tracking, and no subscription fees">
             <img class="tile-icon" src="assets/clumsy-fetch.png" width="72" height="72" alt="" loading="lazy">
             <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.fetch" aria-describedby="about-fetch">Clumsy Fetch<span class="visually-hidden"> on Google Play</span></a></h3>
             <p class="tile-about" id="about-fetch"><span class="tile-badge">Featured</span> <span>Download videos, music, files, and torrents, with pause and resume. The built-in browser spots media and blocks ads. No account needed.</span></p>
             <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Tools</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+            <div class="tile-shots"><img class="tile-shot" src="assets/shots/fetch.webp" width="560" height="927" alt="" loading="lazy"></div>
           </article>
-          <article class="tile tile--gallery tile--featured" data-cat="photo" data-privacy="Ad-free · 100% on-device" data-highlights="Compare photos and videos side by side with synced zoom and pan|Before-and-after slider to inspect edits and color grading|Find similar shots while keeping your library completely offline">
+          <article id="tile-gallery" class="tile tile--gallery tile--featured showcase" data-cat="photo" data-privacy="Ad-free · 100% on-device" data-highlights="Compare photos and videos side by side with synced zoom and pan|Before-and-after slider to inspect edits and color grading|Find similar shots while keeping your library completely offline">
             <img class="tile-icon" src="assets/clumsy-gallery.png" width="72" height="72" alt="" loading="lazy">
             <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.gallery" aria-describedby="about-gallery">Clumsy Gallery<span class="visually-hidden"> on Google Play</span></a></h3>
             <p class="tile-about" id="about-gallery"><span class="tile-badge">Featured</span> <span>Compare photos and videos side by side, sync zoom and pan, or reveal edits with a before-and-after slider. Find similar shots and keep your library on your device.</span></p>
             <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Photos</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
+            <div class="tile-shots"><img class="tile-shot" src="assets/shots/gallery.webp" width="1000" height="614" alt="" loading="lazy"></div>
           </article>
         </div>
         <div class="launcher-stack">
           <div class="launcher launcher--even">
-            <article class="tile tile--keyboard" data-cat="tools" data-privacy="Ad-free · Offline by default" data-highlights="1-tap AI grammar fix using on-device Gemini Nano plus instant local fallback|Designer keycap themes, custom hex accents, and 1,150+ emojis &amp; kaomoji|Zero keystroke logging, Incognito mode, and opt-in-only GIFs">
+            <article id="tile-keyboard" class="tile tile--keyboard" data-cat="tools" data-privacy="Ad-free · Offline by default" data-highlights="1-tap AI grammar fix using on-device Gemini Nano plus instant local fallback|Designer keycap themes, custom hex accents, and 1,150+ emojis &amp; kaomoji|Zero keystroke logging, Incognito mode, and opt-in-only GIFs">
               <span class="tile-pill">New</span>
               <img class="tile-icon" src="assets/ai-grammar-keyboard.png" width="72" height="72" alt="" loading="lazy">
               <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.keyboard" aria-describedby="about-keyboard">AI Grammar Keyboard<span class="visually-hidden"> on Google Play</span></a></h3>
@@ -296,7 +305,7 @@
               <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Keyboard</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
               <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-keyboard" aria-label="About AI Grammar Keyboard">i</button>
             </article>
-            <article class="tile tile--xenon" data-cat="photo" data-privacy="Ad-free · 100% offline" data-highlights="Real-time 5-pass GPU engine for CCD digicam, 35mm film, and Y2K camcorder looks|Authentic flash highlight rolloff, halation bloom, grain, and LED date stamps|Every camera, lens, and full-res export unlocked free with zero watermarks">
+            <article id="tile-xenon" class="tile tile--xenon" data-cat="photo" data-privacy="Ad-free · 100% offline" data-highlights="Real-time 5-pass GPU engine for CCD digicam, 35mm film, and Y2K camcorder looks|Authentic flash highlight rolloff, halation bloom, grain, and LED date stamps|Every camera, lens, and full-res export unlocked free with zero watermarks">
               <span class="tile-pill">New</span>
               <img class="tile-icon" src="assets/xenon04.png" width="72" height="72" alt="" loading="lazy">
               <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.xenon04" aria-describedby="about-xenon">Xenon04: CCD &amp; Vintage Camera<span class="visually-hidden"> on Google Play</span></a></h3>
@@ -304,7 +313,7 @@
               <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Camera</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
               <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-xenon" aria-label="About Xenon04: CCD &amp; Vintage Camera">i</button>
             </article>
-            <article class="tile tile--comic" data-cat="customize" data-privacy="Ad-free · 100% offline" data-highlights="Turn your Android home screen into an interactive comic book layout|Choose from eight distinct comic styles and panel arrangements|Open app folders like comic pages with zero clutter or ads">
+            <article id="tile-comic" class="tile tile--comic" data-cat="customize" data-privacy="Ad-free · 100% offline" data-highlights="Turn your Android home screen into an interactive comic book layout|Choose from eight distinct comic styles and panel arrangements|Open app folders like comic pages with zero clutter or ads">
               <img class="tile-icon" src="assets/clumsy-comic-launcher.png" width="72" height="72" alt="" loading="lazy">
               <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.launcher" aria-describedby="about-comic">Clumsy Comic Launcher<span class="visually-hidden"> on Google Play</span></a></h3>
               <p class="tile-about" id="about-comic"><span>Turn your home screen into a moving comic book. Pick from eight styles, fill the panels with your apps, and open folders like comics.</span></p>
@@ -313,21 +322,21 @@
             </article>
           </div>
           <div class="launcher launcher--even">
-            <article class="tile tile--namaz" data-cat="daily" data-privacy="Ad-free · Local-first, optional encrypted Drive backup" data-highlights="Track daily prayers, fasting days, and personal reflections calmly|Local-first storage so your spiritual log stays private on your phone|Optional encrypted backup to your own Google Drive">
+            <article id="tile-namaz" class="tile tile--namaz" data-cat="daily" data-privacy="Ad-free · Local-first, optional encrypted Drive backup" data-highlights="Track daily prayers, fasting days, and personal reflections calmly|Local-first storage so your spiritual log stays private on your phone|Optional encrypted backup to your own Google Drive">
               <img class="tile-icon" src="assets/namaz.svg" width="72" height="72" alt="" loading="lazy">
               <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=diloopstudios.com.salahtracker" aria-describedby="about-namaz">Namaz Salah &amp; Fasting Tracker<span class="visually-hidden"> on Google Play</span></a></h3>
               <p class="tile-about" id="about-namaz"><span>A calm companion for prayer, fasting, and reflection. Local-first, with optional encrypted Google Drive backup.</span></p>
               <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Tools</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
               <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-namaz" aria-label="About Namaz Salah &amp; Fasting Tracker">i</button>
             </article>
-            <article class="tile tile--voidtype" data-cat="customize" data-privacy="Ad-free · 100% offline" data-highlights="Style handles, bios, and captions with 1337 text and Unicode symbols|Build reusable profile kits and draw your own custom alphabets|Export and share styled text designs cleanly as PNG images">
+            <article id="tile-voidtype" class="tile tile--voidtype" data-cat="customize" data-privacy="Ad-free · 100% offline" data-highlights="Style handles, bios, and captions with 1337 text and Unicode symbols|Build reusable profile kits and draw your own custom alphabets|Export and share styled text designs cleanly as PNG images">
               <img class="tile-icon" src="assets/voidtype.png" width="72" height="72" alt="" loading="lazy">
               <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=diloopstudios.com.leetit" aria-describedby="about-voidtype">VoidType<span class="visually-hidden"> on Google Play</span></a></h3>
               <p class="tile-about" id="about-voidtype"><span>Style handles, bios, and captions with 1337 text and symbols. Build profile kits, draw custom alphabets, and share your designs as PNGs.</span></p>
               <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Text tools</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
               <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-voidtype" aria-label="About VoidType">i</button>
             </article>
-            <article class="tile tile--pets" data-cat="daily" data-privacy="Ad-free · 100% offline" data-highlights="Track doses, refill dates, and vet visits for every pet in one place|Timely reminders so you never miss a medication schedule|Export a clean vet summary PDF to share at appointments">
+            <article id="tile-pets" class="tile tile--pets" data-cat="daily" data-privacy="Ad-free · 100% offline" data-highlights="Track doses, refill dates, and vet visits for every pet in one place|Timely reminders so you never miss a medication schedule|Export a clean vet summary PDF to share at appointments">
               <img class="tile-icon" src="assets/pet-medication-tracker.png" width="72" height="72" alt="" loading="lazy">
               <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.pet_medication_tracker" aria-describedby="about-pets">Pet Medication Tracker<span class="visually-hidden"> on Google Play</span></a></h3>
               <p class="tile-about" id="about-pets"><span>Keep every pet's doses, refills, and vet visits on track. Works offline, with reminders and a vet summary PDF to share.</span></p>
@@ -349,36 +358,38 @@
           </svg>
         </div>
       </div>
-      <div class="launcher">
-        <article class="tile tile--kebda tile--featured is-open" data-privacy="Ad-free · Offline play" data-highlights="Catch orders and build Egyptian liver sandwiches by the sea in Alexandria|Handmade street-food arcade art and quick pick-up-and-play rounds|Completely offline with no ads interrupting your high-score runs">
+      <div class="spotlight spotlight--wide">
+        <article id="tile-kebda" class="tile tile--kebda tile--featured showcase" data-privacy="Ad-free · Offline play" data-highlights="Catch orders and build Egyptian liver sandwiches by the sea in Alexandria|Handmade street-food arcade art and quick pick-up-and-play rounds|Completely offline with no ads interrupting your high-score runs">
           <img class="tile-icon" src="assets/kebda-catch.png" width="72" height="72" alt="" loading="lazy">
           <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.kebda_catch" aria-describedby="about-kebda">Kebda Catch<span class="visually-hidden"> on Google Play</span></a></h3>
           <p class="tile-about" id="about-kebda"><span class="tile-badge">Featured</span> <span>Catch the order and build Egyptian liver sandwiches by the sea in Alexandria. A handmade street-food arcade game with quick offline rounds.</span></p>
           <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Arcade</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
-          <button class="tile-info" type="button" aria-expanded="true" aria-controls="about-kebda" aria-label="About Kebda Catch">i</button>
+          <div class="tile-shots"><img class="tile-shot" src="assets/shots/kebda-catch.webp" width="440" height="810" alt="" loading="lazy"><img class="tile-shot" src="assets/shots/kebda-bridge.webp" width="440" height="810" alt="" loading="lazy"><img class="tile-shot" src="assets/shots/kebda-customers.webp" width="440" height="810" alt="" loading="lazy"></div>
         </article>
-        <article class="tile tile--chai" data-privacy="Ad-free · Offline play" data-highlights="Pour chai, stretch the stream, and serve a lively clay Kerala tea shop|One-finger arcade controls with combo streaks and quirky regulars|Quick offline sessions with zero ads or energy timers">
+      </div>
+      <div class="launcher launcher--even launcher--four">
+        <article id="tile-chai" class="tile tile--chai" data-privacy="Ad-free · Offline play" data-highlights="Pour chai, stretch the stream, and serve a lively clay Kerala tea shop|One-finger arcade controls with combo streaks and quirky regulars|Quick offline sessions with zero ads or energy timers">
           <img class="tile-icon" src="assets/chai-catch.png" width="72" height="72" alt="" loading="lazy">
           <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.chayacatch" aria-describedby="about-chai">Chai Catch: Chaya Kada<span class="visually-hidden"> on Google Play</span></a></h3>
           <p class="tile-about" id="about-chai"><span>Pour chai, stretch the stream, and serve a lively clay Kerala tea shop. Quick one-finger rounds, customer combos, and offline play.</span></p>
           <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Arcade</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
           <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-chai" aria-label="About Chai Catch: Chaya Kada">i</button>
         </article>
-        <article class="tile tile--shadow" data-privacy="Ad-free · Offline play" data-highlights="Steer a star through a painted night sky while echoes trace your past paths|Chain clone clashes, trigger bullet time, and unleash overdrive supernovas|Pure arcade action playable completely offline">
+        <article id="tile-shadow" class="tile tile--shadow" data-privacy="Ad-free · Offline play" data-highlights="Steer a star through a painted night sky while echoes trace your past paths|Chain clone clashes, trigger bullet time, and unleash overdrive supernovas|Pure arcade action playable completely offline">
           <img class="tile-icon" src="assets/shadow-clone.png" width="72" height="72" alt="" loading="lazy">
           <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=diloopstudios.com.game.shadowclone" aria-describedby="about-shadow">Shadow Clone<span class="visually-hidden"> on Google Play</span></a></h3>
           <p class="tile-about" id="about-shadow"><span>Steer a star through a painted night sky as echoes trace your past routes. Chain clone clashes, trigger bullet time, and unleash an overdrive supernova.</span></p>
           <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Arcade</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
           <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-shadow" aria-label="About Shadow Clone">i</button>
         </article>
-        <article class="tile tile--ion" data-privacy="Ad-free · Offline play" data-highlights="Race across glowing space courts and grow your ship's cargo train|43 handcrafted arcade stages with escalating speed and hazards|Supports touch, gamepad, and keyboard controls offline">
+        <article id="tile-ion" class="tile tile--ion" data-privacy="Ad-free · Offline play" data-highlights="Race across glowing space courts and grow your ship's cargo train|43 handcrafted arcade stages with escalating speed and hazards|Supports touch, gamepad, and keyboard controls offline">
           <img class="tile-icon" src="assets/ion-trail-icon.png" width="72" height="72" alt="" loading="lazy">
           <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.clumsytinker.iontrail" aria-describedby="about-ion">Ion Trail: Arcade Space Snake<span class="visually-hidden"> on Google Play</span></a></h3>
           <p class="tile-about" id="about-ion"><span>Race across glowing space courts, trace every path, and grow your ship’s cargo train through 43 stages. Play with touch, gamepad, or keyboard.</span></p>
           <p class="tile-meta"><span>Android <span aria-hidden="true">·</span> Arcade</span> <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15"><use href="#play-icon"/></svg></p>
           <button class="tile-info" type="button" aria-expanded="false" aria-controls="about-ion" aria-label="About Ion Trail: Arcade Space Snake">i</button>
         </article>
-        <article class="tile tile--puddle" data-privacy="Ad-free · Offline play" data-highlights="Tap to summon rain and wash muddy pets parading through town|Bright, cheerful cartoon art built for quick relaxing rounds|Kid-friendly casual play with zero ads and offline support">
+        <article id="tile-puddle" class="tile tile--puddle" data-privacy="Ad-free · Offline play" data-highlights="Tap to summon rain and wash muddy pets parading through town|Bright, cheerful cartoon art built for quick relaxing rounds|Kid-friendly casual play with zero ads and offline support">
           <img class="tile-icon" src="assets/puddle-paws.png" width="72" height="72" alt="" loading="lazy">
           <h3><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.diloopstudios.DisinfectantTunnelForPets" aria-describedby="about-puddle">Puddle Paws<span class="visually-hidden"> on Google Play</span></a></h3>
           <p class="tile-about" id="about-puddle"><span>Tap to make it rain and wash the muddy pets parading through a colorful cartoon town. Quick, splashy rounds for animal lovers.</span></p>
@@ -535,11 +546,15 @@
       const modalPlay = document.getElementById("modal-play");
       let trigger = null;
 
-      for (const link of document.querySelectorAll(".tile h3 a")) {
-        link.addEventListener("click", (event) => {
+      const previews = [...document.querySelectorAll(".tile h3 a")].map((link) => [link, link]);
+      for (const shortcut of document.querySelectorAll(".bench a")) {
+        previews.push([shortcut, document.querySelector(`${shortcut.hash} h3 a`)]);
+      }
+      for (const [opener, link] of previews) {
+        opener.addEventListener("click", (event) => {
           if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
           event.preventDefault();
-          trigger = link;
+          trigger = opener;
           const tile = link.closest(".tile");
           const icon = tile.querySelector(".tile-icon");
           const titleClone = link.cloneNode(true);
